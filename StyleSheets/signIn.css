@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit';
+}
+
+body{
+    background-color: #edf0f5;
+}
+.mainContainer{
+    background-color: #fdfffe;
+   box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+    width: 500px;
+    height: 500px;
+    /* border: 1px solid black; */
+    margin: 200px auto;
+    padding: 2rem;
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    .innerCont{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        width: 350px;
+        height: 100%;
+    }
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+button:hover{
+    cursor: pointer;
+    /* transform: scale(1.1); */
+}
+.SignInUpBtns{
+    width: 300px;
+    background-color: #AAAAAA ;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 2rem;
+    /* padding: 0.6rem; */
+    .authBtns{
+        padding: 0.9rem 0.8rem;
+        background-color: transparent;
+        border: none;
+        font-size: 20px;
+        width: 50%;
+    }
+    #signInToogle{
+        background-color: #1976D2;
+        color: white;
+        border-radius: 2rem 0 0 2rem;
+    }
+    #signUpToogle{
+        border-radius: 0rem 2rem 2rem 0;
+        a{
+            color: black;
+        }
+    }
+}
+.inputFields{
+    /* display: flex; */
+    /* height: 50%; */
+    width: 100%;
+    /* background-color: #1976D2; */
+    .Fields{
+        padding: 0.9rem;
+        width: 100%;
+        margin-bottom: 20px;
+        font-size: 16px;
+        border-radius: 1rem;
+        border: 1px solid gray  ;
+    }
+}
+.passwordInDiv{
+    position: relative;
+}
+.eyeToogle{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: transparent;
+    border: none;
+    img{
+    width: 25px;
+    height: 25px;
+    }
+}
+.hardBtn{
+    width: 100%;
+    .endBtn{
+        width: 100%;
+        padding: 0.9rem 0.6rem;
+        border: none;
+        border-radius: 2rem;
+        background-color: #1976D2;
+        color: white;
+        font-size: 22px;
+    }
+}

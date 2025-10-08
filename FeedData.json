@@ -1,0 +1,282 @@
+[
+    {
+      "post_id": "post_1",
+      "user_info": {
+        "username": "Elias Vance",
+        "first_name_initial": "E",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/1"
+      },
+      "timestamp": "2023-10-27T10:30:00Z",
+      "post_image_url": "./assets/p_img1.png",
+      "description": "E's Pick of the Day: This chic **Women Round Neck Cotton Top** is a total steal at only **$100**! The perfect essential for every casual look. You need this. 😉 #CottonTop #FashionFinds",
+      "likes": 50,
+      "comments": 15,
+      "shares": 5
+    },
+    {
+      "post_id": "post_2",
+      "user_info": {
+        "username": "Clara Bell",
+        "first_name_initial": "C",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/2"
+      },
+      "timestamp": "2023-10-27T14:45:00Z",
+      "post_image_url": "./assets/p_img2_1.png",
+      "description": "Just in! The unbelievably soft **Men Round Neck Pure Cotton T-shirt** for $200. Ideal for weekend hikes or a chill day in. **Bestseller alert!** ⛰️ #PureCotton #MensWear",
+      "likes": 124,
+      "comments": 35,
+      "shares": 12
+    },
+    {
+      "post_id": "post_3",
+      "user_info": {
+        "username": "Ahmed Khan",
+        "first_name_initial": "A",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/3"
+      },
+      "timestamp": "2023-10-28T08:15:00Z",
+      "post_image_url": "./assets/p_img3.png",
+      "description": "A must-have for the little ones! This vibrant **Girls Round Neck Cotton Top** is $220 and is flying off the shelves. Comfy, durable, and super cute! 👧 #KidsTopwear #Bestseller",
+      "likes": 88,
+      "comments": 22,
+      "shares": 3
+    },
+    {
+      "post_id": "post_4",
+      "user_info": {
+        "username": "Sonia Sharma",
+        "first_name_initial": "S",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/4"
+      },
+      "timestamp": "2023-10-28T19:05:00Z",
+      "post_image_url": "./assets/p_img4.png",
+      "description": "Simple, clean, and classic. Grab this everyday **Men Round Neck Pure Cotton T-shirt** for only **$110**. Seriously, stock up now! 👕 #MensStyle #EverydayWear",
+      "likes": 256,
+      "comments": 78,
+      "shares": 25
+    },
+    {
+      "post_id": "post_5",
+      "user_info": {
+        "username": "David Lee",
+        "first_name_initial": "D",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/5"
+      },
+      "timestamp": "2023-10-29T11:55:00Z",
+      "post_image_url": "./assets/p_img5.png",
+      "description": "This coral **Women Round Neck Cotton Top** is giving me major spring vibes! Perfect layering piece for $130. ☀️ #WomensFashion #TopOfThePops",
+      "likes": 310,
+      "comments": 90,
+      "shares": 40
+    },
+    {
+      "post_id": "post_6",
+      "user_info": {
+        "username": "Fatima Zahra",
+        "first_name_initial": "F",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/6"
+      },
+      "timestamp": "2023-10-29T21:20:00Z",
+      "post_image_url": "./assets/p_img6.png",
+      "description": "The green every kid will love! Check out this fun **Girls Round Neck Cotton Top** for $140. Ready for playtime. 🤸‍♀️ #KidsClothes #PlaytimeReady",
+      "likes": 401,
+      "comments": 112,
+      "shares": 15
+    },
+    {
+      "post_id": "post_7",
+      "user_info": {
+        "username": "Michael Chen",
+        "first_name_initial": "M",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/7"
+      },
+      "timestamp": "2023-10-30T07:40:00Z",
+      "post_image_url": "./assets/p_img7.png",
+      "description": "Looking for the perfect business-casual trousers? These **Men Tapered Fit Flat-Front Trousers** are $190. Tapered for a modern, sharp silhouette. 💼 #Bottomwear #SmartCasual",
+      "likes": 95,
+      "comments": 18,
+      "shares": 7
+    },
+    {
+      "post_id": "post_8",
+      "user_info": {
+        "username": "Yara Al-Sayed",
+        "first_name_initial": "Y",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/8"
+      },
+      "timestamp": "2023-10-30T16:10:00Z",
+      "post_image_url": "./assets/p_img8.png",
+      "description": "A fresh take on the classic tee! The **Men Round Neck Pure Cotton T-shirt** in heather gray is $140. Comfort level: expert. 😎 #TshirtLife #MensBasics",
+      "likes": 550,
+      "comments": 140,
+      "shares": 60
+    },
+    {
+      "post_id": "post_9",
+      "user_info": {
+        "username": "Chris Evans",
+        "first_name_initial": "C",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/9"
+      },
+      "timestamp": "2023-10-31T09:00:00Z",
+      "post_image_url": "./assets/p_img9.png",
+      "description": "How cute is this yellow! Brighten up her day with the **Girls Round Neck Cotton Top** for $100. Perfect for sunny days. 🌞 #GirlsFashion #Cotton",
+      "likes": 178,
+      "comments": 45,
+      "shares": 10
+    },
+    {
+      "post_id": "post_10",
+      "user_info": {
+        "username": "Olivia Rodriguez",
+        "first_name_initial": "O",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/10"
+      },
+      "timestamp": "2023-10-31T20:45:00Z",
+      "post_image_url": "./assets/p_img10.png",
+      "description": "Walk the line between smart and casual effortlessly. These **Men Tapered Fit Flat-Front Trousers** are only $110. Your new favorite pair! 🔥 #TaperedFit #MensTrousers",
+      "likes": 320,
+      "comments": 85,
+      "shares": 22
+    },
+    {
+      "post_id": "post_11",
+      "user_info": {
+        "username": "Ben Carter",
+        "first_name_initial": "B",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/11"
+      },
+      "timestamp": "2023-11-01T12:05:00Z",
+      "post_image_url": "./assets/p_img11.png",
+      "description": "Keep it simple, keep it stylish. The **Men Round Neck Pure Cotton T-shirt** in this versatile blue is available for $120. A foundational piece. #MensTees #Cotton",
+      "likes": 201,
+      "comments": 40,
+      "shares": 8
+    },
+    {
+      "post_id": "post_12",
+      "user_info": {
+        "username": "Priya Singh",
+        "first_name_initial": "P",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/12"
+      },
+      "timestamp": "2023-11-01T17:30:00Z",
+      "post_image_url": "./assets/p_img12.png",
+      "description": "Never underestimate a quality basic. Snag the **Men Round Neck Pure Cotton T-shirt** for $150. Comfort that lasts all day. 💯 #Topwear #WardrobeStaple",
+      "likes": 450,
+      "comments": 130,
+      "shares": 30
+    },
+    {
+      "post_id": "post_13",
+      "user_info": {
+        "username": "Ryan Walker",
+        "first_name_initial": "R",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/13"
+      },
+      "timestamp": "2023-11-02T06:15:00Z",
+      "post_image_url": "./assets/p_img13.png",
+      "description": "Effortless elegance achieved with this **Women Round Neck Cotton Top** for $130. The cut is flattering, the color is perfect. Get yours now! 💖 #WomensStyle #CasualChic",
+      "likes": 75,
+      "comments": 10,
+      "shares": 2
+    },
+    {
+      "post_id": "post_14",
+      "user_info": {
+        "username": "Aisha Malik",
+        "first_name_initial": "A",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/14"
+      },
+      "timestamp": "2023-11-02T15:50:00Z",
+      "post_image_url": "./assets/p_img14.png",
+      "description": "This cool graphic tee is the one! The **Boy Round Neck Pure Cotton T-shirt** for $160. Durable for play, soft for comfort. 🚀 #BoysTshirt #KidsWear",
+      "likes": 612,
+      "comments": 155,
+      "shares": 75
+    },
+    {
+      "post_id": "post_15",
+      "user_info": {
+        "username": "Ethan Jones",
+        "first_name_initial": "E",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/15"
+      },
+      "timestamp": "2023-11-03T10:20:00Z",
+      "post_image_url": "./assets/p_img15.png",
+      "description": "Comfort is key in these **Men Tapered Fit Flat-Front Trousers** for $140. They look tailored but feel like sweats. The best of both worlds! 👖 #MenBottomwear #WorkLeisure",
+      "likes": 290,
+      "comments": 65,
+      "shares": 18
+    },
+    {
+      "post_id": "post_16",
+      "user_info": {
+        "username": "Luna Perez",
+        "first_name_initial": "L",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/16"
+      },
+      "timestamp": "2023-11-03T18:40:00Z",
+      "post_image_url": "./assets/p_img16.png",
+      "description": "New favorite print unlocked! Grab this playful **Girls Round Neck Cotton Top** for $170. Perfect for brightening up any school day. ✨ #GirlsTopwear #PatternLove",
+      "likes": 380,
+      "comments": 105,
+      "shares": 14
+    },
+    {
+      "post_id": "post_17",
+      "user_info": {
+        "username": "Sean O'Connell",
+        "first_name_initial": "S",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/17"
+      },
+      "timestamp": "2023-11-04T09:35:00Z",
+      "post_image_url": "./assets/p_img17.png",
+      "description": "A sharp look without the effort. The **Men Tapered Fit Flat-Front Trousers** for $150. Upgrade your look instantly. What color are you picking? 🖤 #MensTrousers #FormalWear",
+      "likes": 160,
+      "comments": 30,
+      "shares": 9
+    },
+    {
+      "post_id": "post_18",
+      "user_info": {
+        "username": "Jasmine Kaur",
+        "first_name_initial": "J",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/18"
+      },
+      "timestamp": "2023-11-04T15:25:00Z",
+      "post_image_url": "./assets/p_img18.png",
+      "description": "Get ready for adventure! This awesome **Boy Round Neck Pure Cotton T-shirt** for $180. Ultra-soft cotton for sensitive skin and endless energy. 🥳 #BoysFashion #TeeShirt",
+      "likes": 275,
+      "comments": 55,
+      "shares": 11
+    },
+    {
+      "post_id": "post_19",
+      "user_info": {
+        "username": "Gabriel Souza",
+        "first_name_initial": "G",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/19"
+      },
+      "timestamp": "2023-11-05T13:10:00Z",
+      "post_image_url": "./assets/p_img19.png",
+      "description": "This is *the* summer tee for boys! The **Round Neck Pure Cotton T-shirt** for $160. Lightweight and breathable. Perfect for the playground. ☀️ #KidsClothes #Cotton",
+      "likes": 195,
+      "comments": 48,
+      "shares": 6
+    },
+    {
+      "post_id": "post_20",
+      "user_info": {
+        "username": "Zara Hassan",
+        "first_name_initial": "Z",
+        "user_profile_pic_url": "https://placeimg.com/50/50/people/20"
+      },
+      "timestamp": "2023-11-05T22:00:00Z",
+      "post_image_url": "./assets/p_img20.png",
+      "description": "Need a chic look that feels like PJs? Our **Women Palazzo Pants with Waist Belt** are $190 and deliver on comfort *and* style. Belt included! 💃 #Palazzo #Bottomwear",
+      "likes": 480,
+      "comments": 120,
+      "shares": 35
+    }
+  ]

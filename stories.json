@@ -1,0 +1,272 @@
+[
+{
+"name": "Alice Johnson",
+"initialLetter": "A",
+"date": "October 7, 2025",
+"time": "11:45:05 AM",
+"status": "online",
+"bgColor": "rgb(28, 137, 192)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Bob Smith",
+"initialLetter": "B",
+"date": "October 4, 2025",
+"time": "4:02:40 PM",
+"status": "offline",
+"bgColor": "rgb(255, 140, 0)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Charlie Brown",
+"initialLetter": "C",
+"date": "October 6, 2025",
+"time": "8:22:11 AM",
+"status": "online",
+"bgColor": "rgb(153, 50, 204)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Diana Prince",
+"initialLetter": "D",
+"date": "October 7, 2025",
+"time": "1:07:55 PM",
+"status": "online",
+"bgColor": "rgb(0, 128, 0)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Ethan Hunt",
+"initialLetter": "E",
+"date": "October 2, 2025",
+"time": "9:18:22 PM",
+"status": "offline",
+"bgColor": "rgb(255, 69, 0)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Fiona Glenanne",
+"initialLetter": "F",
+"date": "October 5, 2025",
+"time": "2:33:01 AM",
+"status": "online",
+"bgColor": "rgb(70, 130, 180)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "George Taylor",
+"initialLetter": "G",
+"date": "October 7, 2025",
+"time": "3:50:49 PM",
+"status": "online",
+"bgColor": "rgb(220, 20, 60)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Hannah Montana",
+"initialLetter": "H",
+"date": "October 1, 2025",
+"time": "10:11:15 AM",
+"status": "offline",
+"bgColor": "rgb(100, 149, 237)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Ivy Queen",
+"initialLetter": "I",
+"date": "October 3, 2025",
+"time": "1:15:30 PM",
+"status": "online",
+"bgColor": "rgb(50, 205, 50)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Jack Sparrow",
+"initialLetter": "J",
+"date": "October 6, 2025",
+"time": "11:59:59 PM",
+"status": "offline",
+"bgColor": "rgb(0, 0, 128)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Kelly Kapowski",
+"initialLetter": "K",
+"date": "October 7, 2025",
+"time": "8:04:08 AM",
+"status": "online",
+"bgColor": "rgb(255, 105, 180)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Liam Neeson",
+"initialLetter": "L",
+"date": "October 5, 2025",
+"time": "7:28:17 PM",
+"status": "online",
+"bgColor": "rgb(139, 0, 0)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Mia Wallace",
+"initialLetter": "M",
+"date": "October 4, 2025",
+"time": "1:00:00 AM",
+"status": "offline",
+"bgColor": "rgb(64, 224, 208)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Noah Bennet",
+"initialLetter": "N",
+"date": "October 7, 2025",
+"time": "9:42:31 PM",
+"status": "online",
+"bgColor": "rgb(218, 165, 32)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Olivia Pope",
+"initialLetter": "O",
+"date": "October 3, 2025",
+"time": "3:10:05 AM",
+"status": "offline",
+"bgColor": "rgb(147, 112, 219)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Peter Quill",
+"initialLetter": "P",
+"date": "October 6, 2025",
+"time": "12:55:20 PM",
+"status": "online",
+"bgColor": "rgb(255, 99, 71)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Quinn Fabray",
+"initialLetter": "Q",
+"date": "October 1, 2025",
+"time": "6:14:45 PM",
+"status": "online",
+"bgColor": "rgb(124, 252, 0)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Ryan Gosling",
+"initialLetter": "R",
+"date": "October 5, 2025",
+"time": "4:38:09 AM",
+"status": "offline",
+"bgColor": "rgb(169, 169, 169)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Sarah Connor",
+"initialLetter": "S",
+"date": "October 7, 2025",
+"time": "2:10:52 PM",
+"status": "online",
+"bgColor": "rgb(240, 128, 128)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Thomas Anderson",
+"initialLetter": "T",
+"date": "October 4, 2025",
+"time": "7:03:19 PM",
+"status": "online",
+"bgColor": "rgb(75, 0, 130)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Uma Thurman",
+"initialLetter": "U",
+"date": "October 2, 2025",
+"time": "11:29:40 PM",
+"status": "offline",
+"bgColor": "rgb(0, 255, 255)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Victor Stone",
+"initialLetter": "V",
+"date": "October 6, 2025",
+"time": "5:00:00 AM",
+"status": "online",
+"bgColor": "rgb(255, 20, 147)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Wanda Maximoff",
+"initialLetter": "W",
+"date": "October 7, 2025",
+"time": "6:17:33 AM",
+"status": "offline",
+"bgColor": "rgb(189, 183, 107)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Xavier Woods",
+"initialLetter": "X",
+"date": "October 3, 2025",
+"time": "10:49:12 PM",
+"status": "online",
+"bgColor": "rgb(0, 191, 255)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Yara Greyjoy",
+"initialLetter": "Y",
+"date": "October 5, 2025",
+"time": "3:11:25 AM",
+"status": "online",
+"bgColor": "rgb(255, 165, 0)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Zane Copeland",
+"initialLetter": "Z",
+"date": "October 1, 2025",
+"time": "9:00:00 PM",
+"status": "offline",
+"bgColor": "rgb(178, 34, 34)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Jenna Rink",
+"initialLetter": "J",
+"date": "October 7, 2025",
+"time": "1:00:00 PM",
+"status": "online",
+"bgColor": "rgb(60, 179, 113)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Ken Adams",
+"initialLetter": "K",
+"date": "October 4, 2025",
+"time": "1:23:45 AM",
+"status": "online",
+"bgColor": "rgb(186, 85, 211)",
+"fontColor": "rgb(255, 255, 255)"
+},
+{
+"name": "Leia Organa",
+"initialLetter": "L",
+"date": "October 6, 2025",
+"time": "7:50:30 PM",
+"status": "offline",
+"bgColor": "rgb(255, 223, 0)",
+"fontColor": "rgb(0, 0, 0)"
+},
+{
+"name": "Morpheus",
+"initialLetter": "M",
+"date": "October 2, 2025",
+"time": "4:00:00 PM",
+"status": "online",
+"bgColor": "rgb(112, 128, 144)",
+"fontColor": "rgb(255, 255, 255)"
+}
+]

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connectivity Feed</title>
+    <link rel="stylesheet" href="./StyleSheets/index.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logoDiv">
+        <a href="/"><img src="./assets/Logo.png" alt="" /></a>
+      </div>
+      <div class="userDiv">
+        <button class="menuBtn">
+          <img
+            style="width: 35px; height: 35px"
+            src="./assets/user.png"
+            alt=""
+          />
+        </button>
+        <div class="dropDrown">
+          <h4 class="userName">Sarmad</h4>
+          <div class="logOutDiv">
+            <a href="./signIn.html" class="logout"><button>Logout</button></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <section class="MainContainerDiv">
+      <!-- side navigation -->
+      <div class="sidePanel">
+        <div class="nameHead">
+          <h1 class="nameH"></h1>
+        </div>
+        <div class="Panelinnerdiv" id="feedDiv">
+          <img class="sidenavImg" src="./assets/category.png" alt="" />
+          <h4 class="sidePanelText">Feed</h4>
+        </div>
+        <div class="Panelinnerdiv" id="friendsDiv">
+          <img class="sidenavImg" src="./assets/high-five.png" alt="" />
+          <h4 class="sidePanelText">Friends</h4>
+        </div>
+        <div class="Panelinnerdiv" id="chatDiv">
+          <img class="sidenavImg" src="./assets/chat.png" alt="" />
+          <h4 class="sidePanelText">Chat</h4>
+        </div>
+        <div class="Panelinnerdiv" id="eventDiv">
+          <img class="sidenavImg" src="./assets/appointment.png" alt="" />
+          <h4 class="sidePanelText">Events</h4>
+        </div>
+        <div class="Panelinnerdiv" id="watchDiv">
+          <img class="sidenavImg" src="./assets/streaming.png" alt="" />
+          <h4 class="sidePanelText">Watch Videos</h4>
+        </div>
+        <div class="Panelinnerdiv" id="photosDiv">
+          <img class="sidenavImg" src="./assets/image.png" alt="" />
+          <h4 class="sidePanelText">Photos</h4>
+        </div>
+        <div class="Panelinnerdiv" id="filesDiv">
+          <img class="sidenavImg" src="./assets/document.png" alt="" />
+          <h4 class="sidePanelText">Files</h4>
+        </div>
+        <div class="Panelinnerdiv" id="marketPlace">
+          <img class="sidenavImg" src="./assets/marketplace.png" alt="" />
+          <h4 class="sidePanelText">MarketPlace</h4>
+        </div>
+      </div>
+      <!-- feed section -->
+      <div class="feed">
+        <!-- <div class="card" data-index='${post_id}'>
+            <div class="Identity">
+                <h4 class="userImage" >${post.user_info.first_name_initial}</h4>
+                <h3 class="userName" >${post.user_info.userName}</h3>
+            </div>
+            <h5 class='time'>
+                ${post.timestamp}
+            </h5>
+            <h3 class="descriptionText">
+                ${post.description}
+            </h3>
+            <div class="postImageDiv">
+                <img src="${post.post_image_url}" class="postImage" alt="">
+            </div>
+            <div class="LikeShareComment">
+                <div class="likeDiv">
+                    <img src="./assets/like.png" alt="">
+                    <p>${post.likes}</p>
+                </div>
+                <div class="commentDiv">
+                    <img src="./assets/chat.png" alt="">
+                    <p>${post.comments}</p>
+                </div>
+                <div class="shareDiv">
+                    <img src="./assets/share.png" alt="">
+                    <p>${post.shares}</p>
+                </div>
+            </div>
+        </div> -->
+      </div>
+      <div class="extraDivToShow">
+        <div class="1stCol">
+          <div class="storiesDivMain">
+            <div class="storiesTop">
+              <h4>Stories</h4>
+              <img src="./assets/more.png" style="height: 25px" alt="" />
+            </div>
+            <div class="storiesData"></div>
+            <div class="stroiesEnd">
+              <button>SEE ALL</button>
+            </div>
+          </div>
+          <div class="eventPanel">
+            <div class="storiesTop">
+              <h4>Events</h4>
+              <img src="./assets/more.png" style="height: 25px" alt="" />
+            </div>
+            <div class="eventMiddleDiv">
+              <div class="eventImgText">
+                <img
+                  src="./assets/appointment.png"
+                  style="height: 25px"
+                  alt=""
+                />
+                <h4>10 Event Invites</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>Abraham's BirthDay</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>Haider's BirthDay</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>John's BirthDay</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="2ndCol">
+          <!-- channels -->
+          <div class="storiesDivMain">
+            <div class="storiesTop">
+              <h4 style="color: rgb(168, 166, 166)">Channels</h4>
+              <img src="./assets/more.png" style="height: 25px" alt="" />
+            </div>
+            <div class="eventMiddleDiv">
+              <div class="eventImgText">
+                <img
+                  src="./assets/appointment.png"
+                  style="height: 25px"
+                  alt=""
+                />
+                <h4>10 Event Invites</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>Abraham's BirthDay</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>Haider's BirthDay</h4>
+              </div>
+              <div class="eventImgText">
+                <img src="./assets/giftbox.png" style="height: 25px" alt="" />
+                <h4>John's BirthDay</h4>
+              </div>
+            </div>
+          </div>
+
+          <!-- friends Lists -->
+
+          <div class="FriendsDivMain">
+            <div class="friendsTop">
+              <h4>Friends</h4>
+              <img src="./assets/more.png" style="height: 25px" alt="" />
+            </div>
+            <div class="friendListData"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script src="./Scripts/home.js"></script>
+  <!-- <script src="./FeedData.json" ></script> -->
+</html>

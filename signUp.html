@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="./StyleSheets/signUp.css" />
+  </head>
+  <body>
+    <div class="mainContainer">
+      <div class="innerCont">
+        <div class="LogoImg">
+          <img src="./assets/Logo.png" alt="" />
+        </div>
+        <div class="SignInUpBtns">
+          <button class="authBtns" id="signInToogle">
+            <a href="./signIn.html">Sign In</a>
+          </button>
+          <button class="authBtns" id="signUpToogle">
+            <a href="#">Sign Up</a>
+          </button>
+        </div>
+        <div class="inputFields">
+          <!-- signUp fields  -->
+          <div class="signUpdiv">
+            <input
+              class="Fields"
+              type="text"
+              value=""
+              placeholder="UserName"
+              id="userName"
+              required
+            />
+            <div class="passwordInDiv">
+              <input
+                class="Fields"
+                type="password"
+                required
+                value=""
+                placeholder="Password"
+                id="passwordup"
+              />
+              <button id="Eye1" class="eyeToogle">
+                <img src="./assets/hidden.png"  alt="" />
+              </button>
+            </div>
+            <div class="passwordInDiv" >
+              <input
+                class="Fields"
+                type="password"
+                required
+                value=""
+                placeholder="Confirm Password"
+                id="ConfirmPassword"
+              />
+              <button id="Eye2" class="eyeToogle">
+                <img src="./assets/hidden.png"  alt="" />
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="hardBtn">
+          <button class="endBtn" type="submit" id="createAccountBtn">Create Account</button>
+        </div>
+        <div class="endText">
+          <p class="paramText"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./Scripts/signUp.js" ></script>
+</html>

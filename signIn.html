@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In</title>
+    <link rel="stylesheet" href="./StyleSheets/signIn.css" />
+  </head>
+  <body>
+    <div class="mainContainer">
+      <div class="innerCont">
+        <div class="LogoImg">
+          <img src="./assets/Logo.png" alt="" />
+        </div>
+        <div class="SignInUpBtns">
+          <button class="authBtns" id="signInToogle">
+            <a href="#">Sign In</a>
+          </button>
+          <button class="authBtns" id="signUpToogle">
+            <a href="./signUp.html">Sign Up</a>
+          </button>
+        </div>
+        <div class="inputFields">
+          <input
+            class="Fields"
+            type="text"
+            required
+            value=""
+            placeholder="Username"
+            id="userNameIn"
+          />
+          <div class="passwordInDiv" >
+              <input
+                class="Fields"
+                type="password"
+                required
+                value=""
+                placeholder="Password"
+                id="PasswordIn"
+              />
+              <button id="Eye1" class="eyeToogle">
+                <img src="./assets/hidden.png"  alt="" />
+              </button>
+            </div>
+        </div>
+        <div class="hardBtn">
+          <button class="endBtn" type="submit" id="signBtn">Sign In</button>
+        </div>
+        <div class="endText">
+          <p class="paramText"></p>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./Scripts/signIn.js" ></script>
+</html>

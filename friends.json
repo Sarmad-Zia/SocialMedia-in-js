@@ -1,0 +1,177 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Johnson",
+    "initial": "A",
+    "mutual_friends_count": 12,
+    "status": "Add Friend"
+  },
+  {
+    "id": 2,
+    "name": "Benjamin Lee",
+    "initial": "B",
+    "mutual_friends_count": 5,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 3,
+    "name": "Carla Ramirez",
+    "initial": "C",
+    "mutual_friends_count": 34,
+    "status": "Friends"
+  },
+  {
+    "id": 4,
+    "name": "David Chen",
+    "initial": "D",
+    "mutual_friends_count": 8,
+    "status": "Add Friend"
+  },
+  {
+    "id": 5,
+    "name": "Emily White",
+    "initial": "E",
+    "mutual_friends_count": 1,
+    "status": "Add Friend"
+  },
+  {
+    "id": 6,
+    "name": "Frank Garcia",
+    "initial": "F",
+    "mutual_friends_count": 22,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 7,
+    "name": "Grace Kim",
+    "initial": "G",
+    "mutual_friends_count": 45,
+    "status": "Friends"
+  },
+  {
+    "id": 8,
+    "name": "Henry Wong",
+    "initial": "H",
+    "mutual_friends_count": 10,
+    "status": "Add Friend"
+  },
+  {
+    "id": 9,
+    "name": "Ivy Rodriguez",
+    "initial": "I",
+    "mutual_friends_count": 7,
+    "status": "Add Friend"
+  },
+  {
+    "id": 10,
+    "name": "Jack Miller",
+    "initial": "J",
+    "mutual_friends_count": 51,
+    "status": "Friends"
+  },
+  {
+    "id": 11,
+    "name": "Kelly Davis",
+    "initial": "K",
+    "mutual_friends_count": 2,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 12,
+    "name": "Liam Scott",
+    "initial": "L",
+    "mutual_friends_count": 18,
+    "status": "Add Friend"
+  },
+  {
+    "id": 13,
+    "name": "Mia Taylor",
+    "initial": "M",
+    "mutual_friends_count": 60,
+    "status": "Friends"
+  },
+  {
+    "id": 14,
+    "name": "Noah Brown",
+    "initial": "N",
+    "mutual_friends_count": 9,
+    "status": "Add Friend"
+  },
+  {
+    "id": 15,
+    "name": "Olivia Moore",
+    "initial": "O",
+    "mutual_friends_count": 3,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 16,
+    "name": "Peter Wilson",
+    "initial": "P",
+    "mutual_friends_count": 29,
+    "status": "Friends"
+  },
+  {
+    "id": 17,
+    "name": "Quinn Harris",
+    "initial": "Q",
+    "mutual_friends_count": 4,
+    "status": "Add Friend"
+  },
+  {
+    "id": 18,
+    "name": "Riley Clark",
+    "initial": "R",
+    "mutual_friends_count": 15,
+    "status": "Add Friend"
+  },
+  {
+    "id": 19,
+    "name": "Sofia Lewis",
+    "initial": "S",
+    "mutual_friends_count": 38,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 20,
+    "name": "Thomas King",
+    "initial": "T",
+    "mutual_friends_count": 20,
+    "status": "Friends"
+  },
+  {
+    "id": 21,
+    "name": "Ursula Hall",
+    "initial": "U",
+    "mutual_friends_count": 6,
+    "status": "Add Friend"
+  },
+  {
+    "id": 22,
+    "name": "Victor Allen",
+    "initial": "V",
+    "mutual_friends_count": 11,
+    "status": "Add Friend"
+  },
+  {
+    "id": 23,
+    "name": "Wendy Baker",
+    "initial": "W",
+    "mutual_friends_count": 31,
+    "status": "Friends"
+  },
+  {
+    "id": 24,
+    "name": "Xavier Green",
+    "initial": "X",
+    "mutual_friends_count": 16,
+    "status": "Confirm Request"
+  },
+  {
+    "id": 25,
+    "name": "Yara Adams",
+    "initial": "Y",
+    "mutual_friends_count": 25,
+    "status": "Friends"
+  }
+]

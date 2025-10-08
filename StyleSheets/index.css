@@ -1,0 +1,741 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+/* Base Styles */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: #f0f0f0;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Navigation Bar */
+nav {
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.4rem 1rem;
+    padding-right: 5rem;
+}
+
+nav .logoDiv,
+nav .userDiv {
+    cursor: pointer;
+}
+
+nav .userDiv {
+    position: relative;
+}
+
+.menuBtn {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+/* Dropdown Menu */
+.dropDrown {
+    display: none;
+    text-align: center;
+    background-color: white;
+    position: absolute;
+    padding: 0.6rem 1.5rem;
+    top: 80px;
+    right: 0px;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.dropDrown h4 {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.dropDrown .logOutDiv {
+    width: 100%;
+}
+
+.dropDrown .logOutDiv button {
+    width: 100%;
+    padding: 1rem 2rem;
+    font-size: 16px;
+    border-radius: 0.8rem;
+    color: white;
+    border: none;
+    background-color: #FF8C00;
+    cursor: pointer;
+}
+
+/* Main Layout Container - Adjusted for Gap */
+.MainContainerDiv {
+    display: flex;
+    justify-content: space-between;
+    height: calc(100vh - 4.8rem);
+    /* ADDED GAP between the inner divs */
+    gap: 1rem; 
+    /* padding: 0 1rem; Added padding to prevent gap from pushing edges */
+}
+
+/* Side Panel - Width reverted to original 10% on desktop */
+.sidePanel {
+    background-color: #ffffff;
+    width: 15%; 
+    display: flex;
+    flex-direction: column;
+}
+
+.sidePanel .Panelinnerdiv {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #e4e3e2;
+}
+
+.sidePanel .Panelinnerdiv:hover {
+    background-color: #1976D2;
+    cursor: pointer;
+    transform: scale(1.05); /* Slightly less dramatic scale */
+}
+
+.sidePanel .Panelinnerdiv:hover .sidePanelText {
+    color: #FF8C00;
+}
+
+.sidenavImg {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+}
+
+/* Extra Content Div - Adjusted to make room for feed and gap */
+.extraDivToShow {
+    /* Adjusted width to balance the layout: 10% (Side) + 50% (Feed) + 1rem gap + 1rem gap + 38% (Extra) = 100% */
+    width: 43%; 
+    padding: 2rem;
+}
+
+/* Feed Section (Main Content) - Adjusted width to make room for gap */
+.feed {
+    height: 100%;
+    width: 45%; /* Adjusted width */
+    overflow-y: auto;
+
+    /* background-color: #FF8C00; */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    flex-shrink: 1;
+    gap: 1rem;
+}
+
+.feed::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+/* Card Styles */
+.card {
+    padding: 2rem;
+    width: 90%;
+    max-width: 600px;
+    margin: 1rem 0;
+    background-color: white;
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.card .Identity {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card .Identity h4 {
+    background-color: gray;
+    color: white;
+    font-size: 20px;
+    padding: 5px 10px;
+    border-radius: 50%;
+}
+
+.card .time {
+    color: #929190;
+    width: 100%;
+    margin: 10px 0;
+    font-size: 0.9rem;
+}
+
+.card .descriptionText {
+    /* color: #696867; */
+    width: 100%;
+    margin: 10px 0;
+    text-align: justify;
+    font-size: 14px;
+    font-weight: 200;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card .postImageDiv {
+    margin: 10px 0;
+    width: 100%;
+    height: 300px;
+    border: 1px solid #e9820428;
+    border-radius: 2rem;
+    overflow: hidden;
+}
+
+.card .postImageDiv img {
+    border-radius: 2rem;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.LikeShareComment {
+    padding: 0.5rem 0;
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.likeDiv,
+.commentDiv,
+.shareDiv {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #696867;
+    cursor: pointer;
+    padding: 0.25rem 0.5rem;
+    transition: background-color 0.2s;
+}
+
+.likeDiv:hover,
+.commentDiv:hover,
+.shareDiv:hover {
+    background-color: #e9e9e9;
+    border-radius: 0.5rem;
+}
+
+.likeDiv img,
+.commentDiv img,
+.shareDiv img {
+    width: 24px;
+    height: 24px;
+}
+
+.friend_btn,
+.remove_friend_btn {
+    padding: 0.8rem 1rem;
+    border: none;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.friend_btn {
+    background-color: #1976D2;
+    color: white;
+}
+
+.remove_friend_btn {
+    background-color: #FF8C00;
+    color: white;
+}
+
+.friend_btn:hover,
+.remove_friend_btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.mutualNBtns {
+    display: flex;
+    margin: 1rem 0;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+/* ------------------------------------------- */
+/* event section - Original CSS Reverted       */
+/* ------------------------------------------- */
+.eventCard{
+    border-radius: 2rem;
+    border: 1px solid #c2bdb9;
+    background-color: #1976D2;
+    width: 500px;
+    .lowerPart{
+        padding: 1.5rem;
+        margin-top: 10rem;
+        background-color: white;
+        border-radius: 0 0 2rem 2rem;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+.eventDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.InterstedGoing, .date, .interstedG, .location{
+    color: #928f8c;
+}
+.btnsEvent{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    .statusBtn{
+        padding: 0.6rem 1rem;
+        cursor: pointer;
+        width: 40%;
+        background-color: #1976D2;
+        border: none;
+        border-radius: 2rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        h4{
+            color: white;
+            font-size: 16px;
+        }
+    }
+    .ShareBtn{
+        padding: 0.6rem 1rem;
+        width: 40%;
+        background-color: #e7e8e9;
+        cursor: pointer;
+        border: none;
+        border-radius: 2rem;
+    }
+}
+
+
+/* ============================================== */
+/* ============= MEDIA QUERIES ================== */
+/* ============================================== */
+
+/* Medium devices (Tablets, 768px and up) */
+@media (max-width: 1024px) {
+    nav {
+        padding-right: 1rem;
+    }
+    
+    .MainContainerDiv {
+        gap: 0.8rem; /* Reduced gap for slightly smaller screens */
+    }
+
+    .sidePanel {
+        width: 15%; /* Slight increase to make text readable */
+    }
+
+    .feed {
+        width: 50%; 
+    }
+
+    .extraDivToShow {
+        width: 35%; /* Reduced to give feed and side panel space */
+        padding: 1rem;
+    }
+
+    .card {
+        width: 95%;
+        padding: 1.5rem;
+    }
+
+    .dropDrown {
+        right: -10px;
+    }
+    
+    .eventCard {
+        width: 100%; /* Make event card fit tablet width */
+        max-width: 400px; 
+    }
+}
+
+/* Small devices (Mobile, 576px and up) */
+@media (max-width: 768px) {
+    /* Navigation Bar */
+    nav {
+        padding-right: 1rem;
+        padding-bottom: 0.8rem;
+    }
+
+    /* Main Content Layout */
+    .MainContainerDiv {
+        flex-direction: column; /* Stack elements vertically */
+        height: auto;
+        padding: 0; /* Remove horizontal padding */
+        gap: 0; /* Remove gap when stacking */
+    }
+
+    /* Side Panel - Horizontal Scrollable Menu */
+    .sidePanel {
+        width: 100%; /* Full width */
+        flex-direction: row;
+        overflow-x: auto; /* Enable horizontal scrolling */
+        height: auto;
+        border-bottom: 1px solid #e4e3e2;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+
+    .sidePanel::-webkit-scrollbar {
+        display: none;
+    }
+
+    .sidePanel .Panelinnerdiv {
+        flex-shrink: 0; /* Important: prevents menu items from shrinking */
+        padding: 0.8rem 1rem;
+        border-bottom: none;
+        border-right: 1px solid #e4e3e2;
+    }
+
+    .sidePanel .Panelinnerdiv:hover {
+        transform: none; /* Remove transform on hover for horizontal menu */
+    }
+
+    .sidePanelText {
+        display: none; /* Hide text, keep only icons on mobile */
+    }
+
+    .sidenavImg {
+        width: 24px;
+        height: 24px;
+    }
+
+    /* Feed Section (Main Content) */
+    .feed {
+        width: 100%; /* Full width */
+        height: auto;
+        overflow-y: visible;
+    }
+
+    /* Extra Content Div */
+    .extraDivToShow {
+        width: 100%; /* Full width */
+        padding: 1rem;
+    }
+
+    /* Card adjustments */
+    .card {
+        width: 95%;
+        padding: 1rem;
+        margin: 0.5rem auto; /* Center the cards */
+    }
+
+    .mutualNBtns {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .friend_btn,
+    .remove_friend_btn {
+        width: 100%;
+        font-size: 14px;
+        padding: 0.6rem 1rem;
+    }
+    
+    .eventCard {
+        width: 95%; /* Make event card fit mobile width */
+        margin: 1rem auto;
+    }
+    
+    .eventCard .lowerPart {
+         margin-top: 100px; /* Reduced margin top for smaller screens if image isn't loading */
+    }
+}
+
+/* Very Small devices (e.g., small phones, < 480px) */
+@media (max-width: 480px) {
+    /* Navigation Bar */
+    nav {
+        padding: 0.5rem;
+    }
+
+    /* Dropdown */
+    .dropDrown {
+        top: 55px;
+    }
+
+    /* Side Panel */
+    .sidePanel .Panelinnerdiv {
+        padding: 0.5rem;
+    }
+
+    /* Feed Cards */
+    .card {
+        padding: 0.8rem;
+    }
+
+    /* Event Buttons */
+    .btnsEvent {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .btnsEvent .statusBtn,
+    .btnsEvent .ShareBtn {
+        width: 100%;
+        padding: 0.5rem;
+    }
+}
+
+  /* event section */
+  .eventCard{
+    border-radius: 2rem;
+    border: 1px solid #c2bdb9;
+    background-color: #1976D2;
+    width: 500px;
+    .lowerPart{
+      padding: 1.5rem;
+      margin-top: 10rem;
+      background-color: white;
+      border-radius: 0 0 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+  .eventDetails{
+    display: flex;
+      flex-direction: column;
+      gap: 10px;
+  }
+  .InterstedGoing, .date, .interstedG, .location{
+    color: #928f8c;
+  }
+  .btnsEvent{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    .statusBtn{
+      padding: 0.6rem 1rem;
+      cursor: pointer;
+      width: 40%;
+      background-color: #1976D2;
+      border: none;
+      border-radius: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      h4{
+        color: white;
+        font-size: 16px;
+      }
+    }
+    .ShareBtn{
+      padding: 0.6rem 1rem;
+      width: 40%;
+      background-color: #e7e8e9;
+      cursor: pointer;
+      border: none;
+      border-radius: 2rem;
+    }
+  }
+/* here start the 3rd portion of main */
+ /* ==================================== */
+/* === BASE STYLES & MOBILE FIRST === */
+/* ==================================== */
+
+/*
+* The initial styles here are designed for mobile (single column)
+* This is a 'Mobile First' approach.
+*/
+
+.extraDivToShow {
+    /* Mobile: Stack items vertically (single column) */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0 10px; /* Add some padding to the main container for mobile */
+}
+
+.storiesTop, .friendsTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    background-color: white;
+    margin-bottom: 10px;
+    /* Use a smaller border-radius for mobile top */
+    border-radius: 1rem 1rem 0 0; 
+}
+
+.storiesData, .friendListData {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    padding: 1rem 0.8rem;
+    /* Mobile: Use more relative height or auto to prevent too much wasted space */
+    height: auto; 
+    max-height: 40vh; /* Set a max height and let it scroll */
+    overflow-y: scroll;
+    /* Ensure the data containers have rounded corners at the bottom */
+    border-radius: 0 0 1rem 1rem; 
+}
+
+/* Scrollbar hiding for mobile (and desktop for consistency) */
+.storiesData::-webkit-scrollbar,
+.friendListData::-webkit-scrollbar,
+.eventMiddleDiv::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+.stroiesEnd {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.stroiesEnd button {
+    width: 100%;
+    height: 100%;
+    background-color: #1288fd41;
+    padding: 0.8rem 0.8rem; /* Slightly more vertical padding for easier tap */
+    color: #0080ff;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.story {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.story .userCircle {
+    /* Adjusted size for better visual balance */
+    padding: 0.8rem; 
+    height: 10px;
+    width: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    /* You may want to add a background color or border here, e.g., border: 2px solid #0080ff; */
+}
+
+.story .storyDetail h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.story .storyDetail h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    font-size: 12px;
+    color: #999795;
+}
+
+.eventMiddleDiv {
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: white;
+    padding: 2rem;
+    height: 25vh; /* This height might be okay for a quick event view on mobile */
+    border-radius: 1rem; /* Added border-radius for events div */
+    margin: 10px 0; /* Added margin */
+}
+
+.eventMiddleDiv .eventImgText {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.eventMiddleDiv .eventImgText h4 {
+    color: #807f7f;
+    font-weight: 200;
+}
+
+.FriendsDivMain {
+    margin-top: 0; /* Removed top margin since it's now stacked */
+}
+
+.FriendsDivMain .friendsTop {
+    color: rgb(168, 166, 166);
+}
+
+.FriendsDivMain .friendListData {
+    /* Adjusted height for mobile friend list */
+    max-height: 45vh; 
+}
+
+
+/* ==================================== */
+/* === DESKTOP/TABLET STYLES (Overrides) === */
+/* ==================================== */
+@media (min-width: 768px) {
+    .extraDivToShow {
+        /* Desktop: Re-enable the two-column grid layout */
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 0; /* Remove padding if container handles it */
+        padding-right: 1rem;
+    }
+
+    .storiesTop, .friendsTop {
+        /* Revert to original border-radius if desired */
+        border-radius: 2rem 2rem 0 0; 
+        margin-bottom: 10px; /* Keep consistent spacing */
+        margin-top: 10px; /* Keep consistent spacing */
+    }
+
+    .storiesData, .friendListData {
+        /* Revert to fixed height or larger relative height for desktop */
+        height: 40vh; 
+        max-height: none; /* Remove max-height constraint */
+        /* Ensure the data containers have rounded corners at the bottom */
+        border-radius: 0 0 1rem 1rem; 
+    }
+    
+    .FriendsDivMain {
+        margin-top: 0; /* Set to 0 if the grid gap provides spacing */
+    }
+
+    .FriendsDivMain .friendListData {
+        /* Revert to the original specified height */
+        height: 45vh; 
+    }
+
+    .eventMiddleDiv {
+        /* The event div might span the whole width or be placed elsewhere. 
+           If it's *outside* the .extraDivToShow, it should remain a single column. 
+           If it's one of the items in the grid, you'd need a different structure. 
+           Assuming it's a separate block, these styles are fine. 
+        */
+        height: 25vh;
+        margin: 0; /* Remove mobile margin */
+    }
+}
